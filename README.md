@@ -99,3 +99,7 @@ In particular, full service-lifetime identity allocation tombstones, reciprocal
 receipt provenance constraints, format upcasters/fallback replay, and the formal
 guarded scheduler-token protocol are not implemented. Do not treat the current
 release as certified conformance to acceptance criteria 14–20 in their entirety.
+
+## License
+
+Felipe Budinich’s original work is licensed under [MITNC-1.0](LICENSE). The [vendored Theseus code](vendor/theseus/PINNED.md) in `public/lib/`, `tools/bake/`, and `vendor/theseus/` retains its [MIT license](vendor/theseus/LICENSE).
